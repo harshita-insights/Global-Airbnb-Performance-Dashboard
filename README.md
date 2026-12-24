@@ -1,6 +1,6 @@
  # Global Airbnb Performance Dashboard
 
-**Author:** Kavita Kanwar
+**Author:** Harshita
 **LinkedIn:** [linkedin.com/in/harshita-ab0249258](https://www.linkedin.com/in/harshita-ab0249258)
 **Email:** harshita2849@gmail.com
 
