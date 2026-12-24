@@ -1,7 +1,9 @@
  # Global Airbnb Performance Dashboard
 
 **Author:** Harshita
+
 **LinkedIn:** [linkedin.com/in/harshita-ab0249258](https://www.linkedin.com/in/harshita-ab0249258)
+
 **Email:** harshita2849@gmail.com
 
 A Power BI analysis of **279,712 Airbnb listings** and **5.37M reviews** across 10 global cities — built to answer the questions a market-expansion, pricing, or trust & safety team would actually ask.
