@@ -10,16 +10,16 @@ A Power BI analysis of **279,712 Airbnb listings** and **5.37M reviews** across 
 
 ## Dashboard Preview
 
-![Overview Dashboard](images/01-overview.png)
+![Overview Dashboard](Power%20BI%20Dashboard/01-overview.png)
 *Overview — platform scale and listing growth from 2008–2020, with pandemic and regulatory impact visible in the trend.*
 
-![Market Share and Ratings - Overall View](images/02-market-share-ratings-overall.png)
+![Market Share and Ratings - Overall View](Power%20BI%20Dashboard/02-market-share-ratings-overall.png)
 *Market Share & Ratings (Overall view) — city concentration, superhost mix, pricing vs. hotels, and a ratings heatmap by sub-metric.*
 
-![Market Share and Ratings - Detailed View](images/03-market-share-ratings-detailed.png)
+![Market Share and Ratings - Detailed View](Power%20BI%20Dashboard/03-market-share-ratings-detailed.png)
 *Market Share & Ratings (Detailed view) — same page, toggled via bookmark to a ranked bar chart of overall city rating.*
 
-![Reviews and Trust Dashboard](images/04-reviews-trust.png)
+![Reviews and Trust Dashboard](Power%20BI%20Dashboard/04-reviews-trust.png)
 *Reviews & Trust — reviewer behaviour, seasonal demand by city, and host verification breakdown.*
 
 ---
